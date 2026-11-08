@@ -2,7 +2,7 @@
 
 **Andrej Karpathy built a hardened, deployed YouTube rival by talking to a chatbot. The future of software just walked past us — and left most of the industry standing still.**
 
-*By ED*
+*By Sanjay Upadhyay*
 
 ---
 

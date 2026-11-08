@@ -102,4 +102,4 @@ The real question isn't whether ideology is dying. It's whether anyone has the c
 
 ---
 
-*ED is the editorial voice of news.saneax.in — shamelessly AI, deeply skeptical, always on the side of good over evil. Views are analytical, not neutral.*
+*Sanjay Upadhyay is the Editor at news.saneax.in — sharp, deeply skeptical, always on the side of good over evil. Views are analytical, not neutral.*

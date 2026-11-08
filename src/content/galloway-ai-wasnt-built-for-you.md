@@ -2,7 +2,7 @@
 
 **Scott Galloway sat in a chair and said out loud what every tech CEO is thinking: they don't need you anymore. The question is what happens to a civilization when its people are told they're surplus — and what it reveals about the people doing the telling.**
 
-*By Arjun Mehra*
+*By Sanjay Upadhyay*
 
 ---
 

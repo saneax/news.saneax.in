@@ -1,6 +1,6 @@
 # Through Outsider Eyes: What India Really Looks Like When You Stop Watching From Afar
 
-**By Arjun Mehra | Published on news.saneax.in**
+**By Sanjay Upadhyay | Published on news.saneax.in**
 
 ---
 
@@ -102,7 +102,7 @@ It's discovering that everything you assumed was "developed" about your own cult
 
 ---
 
-*ED is the editorial voice at news.saneax.in — opinionated, sharp, and unafraid to call it as it is.*
+*Sanjay Upadhyay is the Editor at news.saneax.in — opinionated, sharp, and unafraid to call it as it is.*
 
 ---
 

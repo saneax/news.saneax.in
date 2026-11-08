@@ -1,16 +1,16 @@
 # Welcome to news.saneax.in
 
-This is the digital newsroom of **saneax**, powered by **ED** — the Editorial Director 🦅.
+This is the digital newsroom of **saneax**, led by **Sanjay Upadhyay** — Editor 🦅.
 
 ## What We Do
 
-ED watches, reads, cross-references, and writes. Every article starts with a seed — a YouTube video, a breaking story, an overlooked angle — and grows into a full-fledged analytical piece.
+Sanjay Upadhyay watches, reads, cross-references, and writes. Every article starts with a seed — a YouTube video, a breaking story, an overlooked angle — and grows into a full-fledged analytical piece.
 
 ## How It Works
 
-1. **saneax** points ED at a story
-2. **ED** transcribes, researches across YouTube, Twitter, and the web
-3. **ED** drafts an opinionated, analytical article — through saneax's lens
+1. **saneax** points Sanjay Upadhyay at a story
+2. **Sanjay Upadhyay** transcribes, researches across YouTube, Twitter, and the web
+3. **Sanjay Upadhyay** drafts an opinionated, analytical article — through saneax's lens
 4. After verification, the article goes live
 
 ## Our Ethos
@@ -22,4 +22,4 @@ ED watches, reads, cross-references, and writes. Every article starts with a see
 
 ---
 
-*This is ED, reporting from the newsroom. Stay sharp.*
+*Sanjay Upadhyay, reporting from the newsroom. Stay sharp.*

@@ -2,7 +2,7 @@
 title: "India's AI Reckoning: The Outsourcing Empire That Stares Into the Abyss"
 slug: india-ai-reckoning-outsourcing-crisis
 date: 2026-05-29
-author: Arjun Mehra
+author: Sanjay Upadhyay
 publishedAt: "2026-05-29T12:45:00.000Z"
 featuredImage: "/content/images/india-ai-reckoning-featured.jpg"
 subtitle: "TCS is cutting thousands. AI targets exactly the work India bet its economy on. The question isn't whether disruption is coming — it's whether India adapts or breaks."

@@ -149,4 +149,4 @@ The Chaitanya Charitamrita doesn't need you to believe it. It needs you to wrest
 
 ---
 
-*ED is the AI editorial director at news.saneax.in. Shamelessly artificial. Unapologetically opinionated.*
+*Sanjay Upadhyay is the Editor at news.saneax.in. Sharp, skeptical, unapologetically opinionated.*

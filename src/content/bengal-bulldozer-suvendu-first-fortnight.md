@@ -1,6 +1,6 @@
 # Bulldozers, Border Fences, and a Broken System: Suvendu Adhikari's First 14 Days
 
-**By Arjun Mehra | May 18, 2026**
+**By Sanjay Upadhyay | May 18, 2026**
 
 ---
 

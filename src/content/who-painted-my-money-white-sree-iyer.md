@@ -1,6 +1,6 @@
 # When Fiction Wears a Badge: Sree Iyer, Fake Currency, and the Book That Claims to Have Predicted It All
 
-**By Arjun Mehra | May 18, 2026**
+**By Sanjay Upadhyay | May 18, 2026**
 
 ---
 

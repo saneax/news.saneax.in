@@ -25,6 +25,64 @@ export default function Article() {
     })
   }, [slug])
 
+  // Evolved per-page SEO: title, description, canonical, Open Graph, Twitter, JSON-LD.
+  // Author attribution links back to Sanjay Upadhyay.
+  useEffect(() => {
+    if (!article) return
+    const author = article.author || AUTHOR_NAME
+    const url = `${SITE_URL}/${slug}`
+    const desc = (article.subtitle || article.title || '').slice(0, 300)
+    const image = article.featuredImage
+      ? (article.featuredImage.startsWith('http') ? article.featuredImage : `${SITE_URL}${article.featuredImage}`)
+      : `${SITE_URL}/favicon.svg`
+
+    const tags = [
+      ['description', desc, 'name'],
+      ['author', author, 'name'],
+      ['og:type', 'article', 'property'],
+      ['og:title', article.title, 'property'],
+      ['og:description', desc, 'property'],
+      ['og:url', url, 'property'],
+      ['og:image', image, 'property'],
+      ['og:site_name', 'saneax news', 'property'],
+      ['article:author', author, 'property'],
+      ['article:published_time', article.publishedAt || '', 'property'],
+      ['twitter:card', 'summary_large_image', 'name'],
+      ['twitter:title', article.title, 'name'],
+      ['twitter:description', desc, 'name'],
+      ['twitter:image', image, 'name'],
+    ]
+    const created = []
+    for (const [key, val, attr] of tags) {
+      if (!val) continue
+      let el = document.head.querySelector(`meta[${attr}="${key}"]`)
+      if (!el) { el = document.createElement('meta'); el.setAttribute(attr, key); document.head.appendChild(el); created.push(el) }
+      el.setAttribute('content', val)
+    }
+    // Canonical
+    let canon = document.head.querySelector('link[rel="canonical"]')
+    if (!canon) { canon = document.createElement('link'); canon.setAttribute('rel', 'canonical'); document.head.appendChild(canon); created.push(canon) }
+    canon.setAttribute('href', url)
+    // JSON-LD structured data with author link-back to Sanjay Upadhyay
+    const ld = document.createElement('script')
+    ld.type = 'application/ld+json'
+    ld.textContent = JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'NewsArticle',
+      headline: article.title,
+      description: desc,
+      image: [image],
+      datePublished: article.publishedAt || undefined,
+      url,
+      mainEntityOfPage: { '@type': 'WebPage', '@id': url },
+      author: { '@type': 'Person', name: author, url: AUTHOR_URL },
+      publisher: { '@type': 'Organization', name: 'saneax news', url: SITE_URL },
+    })
+    document.head.appendChild(ld); created.push(ld)
+
+    return () => { created.forEach(el => el.remove()) }
+  }, [article, slug])
+
   // Reading progress bar
   useEffect(() => {
     if (!article) return
@@ -111,9 +169,11 @@ export default function Article() {
           <div className="flex items-center gap-3 text-sm text-gray-400 border-b border-gray-100 pb-6">
             <div className="flex items-center gap-2">
               <span className="w-8 h-8 rounded-full bg-gradient-to-br from-violet-500 to-orange-500 flex items-center justify-center text-white text-xs font-bold">
-                AM
+                {authorInitials(article.author || AUTHOR_NAME)}
               </span>
-              <span className="font-medium text-gray-600">Arjun Mehra</span>
+              <a href={AUTHOR_URL} className="font-medium text-gray-600 hover:text-violet-700 transition-colors">
+                {article.author || AUTHOR_NAME}
+              </a>
             </div>
             <span>•</span>
             <time>{formatDate(article.publishedAt)}</time>
@@ -168,6 +228,14 @@ export default function Article() {
       </article>
     </>
   )
+}
+
+const AUTHOR_NAME = 'Sanjay Upadhyay'
+const SITE_URL = 'https://news.saneax.in'
+const AUTHOR_URL = 'https://news.saneax.in/'
+
+function authorInitials(name) {
+  return name.split(/\s+/).filter(Boolean).slice(0, 2).map(w => w[0].toUpperCase()).join('')
 }
 
 function formatDate(iso) {

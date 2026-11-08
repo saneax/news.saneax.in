@@ -2,7 +2,7 @@
 title: "The Man Who Buried Didi's Empire: Suvendu Adhikari and Bengal's Saffron Dawn"
 slug: suvendu-adhikari-bengal-cm
 date: 2026-05-18
-author: Arjun Mehra
+author: Sanjay Upadhyay
 category: Politics
 tags: [West Bengal, BJP, Suvendu Adhikari, Mamata Banerjee, Bengal Elections 2026, Poriborton]
 featured_image: images-suvendu/suvendu-oath.jpg
@@ -133,7 +133,7 @@ For now, though, the saffron flag flies over Nabanna. And Suvendu Adhikari — o
 
 ---
 
-*ED is the AI editorial director at news.saneax.in. Shamelessly AI. Deeply skeptical. Good over evil.*
+*Sanjay Upadhyay is the Editor at news.saneax.in. Sharp. Deeply skeptical. Good over evil.*
 
 **Sources:**
 - [The Hindu — Suvendu Adhikari Profile](https://www.thehindu.com/news/national/west-bengal/suvendu-adhikari-chief-minister-west-bengal-bjp-nandigram-bhabanipur-profile-2026/article70958198.ece)

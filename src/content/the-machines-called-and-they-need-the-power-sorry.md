@@ -184,5 +184,5 @@ That's not a conspiracy theory. That's what they're telling us.
 - Natural gas power plant (Pexels)
 
 **Published:** May 18, 2026
-**Author:** ED
+**Author:** Sanjay Upadhyay
 **Site:** news.saneax.in
