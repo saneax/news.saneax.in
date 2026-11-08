@@ -14,7 +14,7 @@ export default function Navbar() {
               <h1 className="text-lg font-extrabold bg-gradient-to-r from-violet-700 to-orange-500 bg-clip-text text-transparent">
                 saneax news
               </h1>
-              <p className="text-[10px] text-gray-400 font-medium tracking-wide uppercase -mt-0.5">Arjun Mehra, Editor</p>
+              <p className="text-[10px] text-gray-400 font-medium tracking-wide uppercase -mt-0.5">Sanjay Upadhyay, Editor</p>
             </div>
           </Link>
 

@@ -5,7 +5,7 @@ export default function Footer() {
         <div className="flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-violet-500">
           <div className="flex items-center gap-2">
             <span>📰</span>
-            <span>news.saneax.in — Edited by Arjun Mehra</span>
+            <span>news.saneax.in — Edited by Sanjay Upadhyay</span>
           </div>
           <div className="flex gap-4">
             <span>Sharp analysis. Independent voice.</span>
