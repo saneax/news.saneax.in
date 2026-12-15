@@ -13,6 +13,12 @@ export default function Footer() {
             <span>Good over evil.</span>
           </div>
         </div>
+        <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 mt-6 pt-5 border-t border-violet-100 text-xs">
+          <span className="uppercase tracking-wider text-violet-300">The saneax network</span>
+          <a href="https://news.saneax.in" className="text-orange-500 hover:underline">News</a>
+          <a href="https://blog.saneax.in" className="text-orange-500 hover:underline">Blog</a>
+          <a href="https://risingstars.saneax.in" className="text-orange-500 hover:underline">Rising Stars</a>
+        </div>
         <div className="text-center mt-4 text-xs text-violet-300">
           Published by saneax.
         </div>
