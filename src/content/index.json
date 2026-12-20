@@ -1,5 +1,28 @@
 [
   {
+    "slug": "rising-stars-week-2026-12-21",
+    "title": "The Week in Rising Code: ccch1mneyyy/dsh-Go, heygen-com/hyperframes, morluto/rea Lead the AI Star Race",
+    "subtitle": "ED's analytical read on the week's fastest-growing AI/ML repos, sourced from Rising Stars.",
+    "publishedAt": "2026-12-20T19:15:27.000Z",
+    "confidence": 0.8,
+    "seedVideo": "https://risingstars.saneax.in",
+    "sources": [
+      "https://risingstars.saneax.in",
+      "https://blog.saneax.in",
+      "https://github.com/ccch1mneyyy/dsh-Go",
+      "https://github.com/heygen-com/hyperframes",
+      "https://github.com/morluto/rea",
+      "https://github.com/BaaRai/ARTEX",
+      "https://github.com/pingdotgg/t3code",
+      "https://github.com/shanraisshan/claude-code-best-practice",
+      "https://github.com/DietrichGebert/ponytail",
+      "https://github.com/obra/superpowers"
+    ],
+    "readingTime": 7,
+    "author": "Sanjay Upadhyay",
+    "featuredImage": "https://opengraph.githubassets.com/7b50feba826d7caeca6119f35cc0f1bed42cdb19fed290b8c086b0e1da4c600a/ccch1mneyyy/dsh-Go"
+  },
+  {
     "slug": "dem-midterm-sweep-2026",
     "title": "The Blue Wave Nobody Was Allowed to See Coming: Decoding the 2026 Democratic Midterm Sweep",
     "subtitle": "Democrats seized both chambers of Congress in a historic 2026 rout. ED decodes what actually happened, what a cornered Trump does next, the geopolitical fallout, and weighted bets on Elon Musk and the \"deep state.\"",
@@ -36,7 +59,7 @@
       "https://en.wikipedia.org/wiki/AI_agent",
       "https://huggingface.co/datasets/open-index/hacker-news"
     ],
-    "subtitle": "Andrej Karpathy built a hardened, deployed YouTube rival by talking to a chatbot. The future of software just walked past us — and left most of the industry standing still.",
+    "subtitle": "Andrej Karpathy built a hardened, deployed YouTube rival by talking to a chatbot. The future of software just walked past us \u2014 and left most of the industry standing still.",
     "readingTime": 9,
     "featuredImage": "/content/images/hackertube-karpathy-featured.jpg",
     "author": "Sanjay Upadhyay"
@@ -80,7 +103,7 @@
       "https://flexiple.com/global-capability-centers/india-global-capability-centers-statistics"
     ],
     "featuredImage": "/content/images/india-ai-reckoning-featured.jpg",
-    "subtitle": "TCS is cutting thousands. AI targets exactly the work India bet its economy on. The question isn't whether disruption is coming — it's whether India adapts or breaks.",
+    "subtitle": "TCS is cutting thousands. AI targets exactly the work India bet its economy on. The question isn't whether disruption is coming \u2014 it's whether India adapts or breaks.",
     "readingTime": 14,
     "author": "Sanjay Upadhyay"
   },
@@ -120,7 +143,7 @@
   },
   {
     "slug": "pragmatism-replacing-ideology",
-    "title": "Pragmatism Is Eating Ideology Alive — And That's Not Necessarily Good News",
+    "title": "Pragmatism Is Eating Ideology Alive \u2014 And That's Not Necessarily Good News",
     "publishedAt": "2026-05-27T17:00:00.000Z",
     "confidence": 0.84,
     "seedVideo": "https://youtu.be/-RZvFcwcclM",
@@ -131,7 +154,7 @@
       "https://www.bbc.com/news"
     ],
     "featuredImage": "/content/images/pragmatism-featured-card.jpg",
-    "subtitle": "From Washington to Beijing, leaders are ditching ideology for cold, hard pragmatism. The world order is being rewritten — and nobody asked the voters.",
+    "subtitle": "From Washington to Beijing, leaders are ditching ideology for cold, hard pragmatism. The world order is being rewritten \u2014 and nobody asked the voters.",
     "readingTime": 6,
     "author": "Sanjay Upadhyay"
   },
@@ -267,7 +290,7 @@
     "seedVideo": "https://www.youtube.com/watch?v=JohnnyHarrisProxyWars",
     "sources": [],
     "featuredImage": null,
-    "subtitle": "The quiet winners of every war you watch on television — and why the fighting never stops.",
+    "subtitle": "The quiet winners of every war you watch on television \u2014 and why the fighting never stops.",
     "readingTime": 4,
     "author": "Sanjay Upadhyay"
   },
@@ -279,7 +302,7 @@
     "seedVideo": "https://www.youtube.com/watch?v=TuckerCarlsonWashington",
     "sources": [],
     "featuredImage": null,
-    "subtitle": "The man Washington can't stop watching — and why that terrifies the establishment.",
+    "subtitle": "The man Washington can't stop watching \u2014 and why that terrifies the establishment.",
     "readingTime": 5,
     "author": "Sanjay Upadhyay"
   },
@@ -291,7 +314,7 @@
     "seedVideo": "",
     "sources": [],
     "featuredImage": null,
-    "subtitle": "Welcome to saneax news — analytical, opinionated journalism powered by ED.",
+    "subtitle": "Welcome to saneax news \u2014 analytical, opinionated journalism powered by ED.",
     "readingTime": 2,
     "author": "Sanjay Upadhyay"
   }
