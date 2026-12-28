@@ -1,5 +1,28 @@
 [
   {
+    "slug": "rising-stars-week-2026-12-28",
+    "title": "The Week in Rising Code: ccch1mneyyy/dsh-Go, pingdotgg/t3code, BaaRai/ARTEX Lead the AI Star Race",
+    "subtitle": "ED's analytical read on the week's fastest-growing AI/ML repos, sourced from Rising Stars.",
+    "publishedAt": "2026-12-28T00:00:18.000Z",
+    "confidence": 0.8,
+    "seedVideo": "https://risingstars.saneax.in",
+    "sources": [
+      "https://risingstars.saneax.in",
+      "https://blog.saneax.in",
+      "https://github.com/ccch1mneyyy/dsh-Go",
+      "https://github.com/pingdotgg/t3code",
+      "https://github.com/BaaRai/ARTEX",
+      "https://github.com/morluto/rea",
+      "https://github.com/debpalash/VoiceStudio",
+      "https://github.com/affaan-m/ECC",
+      "https://github.com/heygen-com/hyperframes",
+      "https://github.com/DietrichGebert/ponytail"
+    ],
+    "readingTime": 8,
+    "author": "Sanjay Upadhyay",
+    "featuredImage": "https://opengraph.githubassets.com/87ce5d6f8a93537bf21e2ca28c56255734678f18e3db73f51ab009c16d3797ef/ccch1mneyyy/dsh-Go"
+  },
+  {
     "slug": "rising-stars-week-2026-12-21",
     "title": "The Week in Rising Code: ccch1mneyyy/dsh-Go, heygen-com/hyperframes, morluto/rea Lead the AI Star Race",
     "subtitle": "ED's analytical read on the week's fastest-growing AI/ML repos, sourced from Rising Stars.",
